@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BATU IT Club - Join the Club</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/extra-pages.css" />
+</head>
+<body>
+
+<!-- القائمة الجانبية المشتركة بين صفحات الموقع -->
+<button class="menu-btn menu-toggle" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+<div id="overlay" onclick="toggleMenu()"></div>
+<nav id="sidebar">
+  <button class="menu-btn menu-toggle" aria-label="Close menu" onclick="toggleMenu()">×</button>
+  <div class="menu-links">
+    <a href="index.html" class="menu-item"><span>⌂</span><span>Home</span></a>
+    <a href="events.html" class="menu-item"><span>▦</span><span>Events</span></a>
+    <a href="resources.html" class="menu-item"><span>⌘</span><span>Learning Resources</span></a>
+    <a href="members.html" class="menu-item"><span>♙</span><span>Members</span></a>
+    <a href="news.html" class="menu-item"><span>▤</span><span>News</span></a>
+    <a href="about.html" class="menu-item"><span>ⓘ</span><span>About Us</span></a>
+    <a href="registration.html" class="menu-item"><span>✎</span><span>Registration</span></a>
+    <a href="join.html" class="menu-item"><span>＋</span><span>Join the Club</span></a>
+  </div>
+</nav>
+
+<!-- بداية صفحة طلب الانضمام للنادي -->
+<main class="extra-page">
+
+  <p class="eyebrow">BATU IT Club / Community</p>
+  <h1 class="page-title">Become a <span class="green-text">Member</span></h1>
+  <p class="page-lead">Interested in technology, teamwork, and building real projects? Tell us a little about yourself.</p>
+  <section class="content-panel form-layout">
+    <!-- نموذج طلب العضوية واختيار اللجنة المناسبة -->
+    <form id="joinForm" class="club-form">
+      <div class="form-field"><label for="joinName">Full name *</label><input id="joinName" required placeholder="Enter your full name"></div>
+      <div class="form-field"><label for="joinEmail">Email *</label><input id="joinEmail" type="email" required placeholder="name@example.com"></div>
+      <div class="form-field"><label for="joinStudent">Student ID *</label><input id="joinStudent" required placeholder="Enter your student ID"></div>
+      <div class="form-field"><label for="joinTrack">Preferred committee *</label><select id="joinTrack" required><option value="">Choose a committee</option><option>Web Development</option><option>Cyber Security</option><option>Public Relations</option><option>Media</option><option>Data Analysis</option></select></div>
+      <div class="form-field full"><label for="joinAbout">Tell us about your interests</label><textarea id="joinAbout" placeholder="What would you like to learn or contribute?"></textarea></div>
+      <div class="form-field full"><button class="primary-action" type="submit">Send Application</button></div>
+    </form>
+    <div id="joinSuccess" class="form-message" role="status" hidden>Thanks for your interest! Your demo application has been submitted successfully.</div>
+  </section>
+
+</main>
+<script src="js/script.js"></script>
+
+<script>
+// بعد التأكد من صحة الحقول المطلوبة، نخفي النموذج ونعرض رسالة النجاح.
+document.getElementById("joinForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+  if (!this.reportValidity()) return;
+  this.hidden = true;
+  document.getElementById("joinSuccess").hidden = false;
+});
+</script>
+
+</body>
+</html>

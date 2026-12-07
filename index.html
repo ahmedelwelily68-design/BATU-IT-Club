@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Batu IT club</title>
+  </head>
+  <body>
+    <!-- زرار فتح المنيو الأساسي في الصفحة -->
+    <img
+      src="icons/Menu.svg"
+      alt="Menu Icon"
+      class="menu-btn"
+      onclick="toggleMenu()"
+    />
+
+    <!-- طبقة التغبيش اللي بتظهر ورا المينيو (لما تدوس عليها المينيو بيقفل) -->
+    <div id="overlay" onclick="toggleMenu()"></div>
+
+    <!-- المينيو الجانبي نفسه -->
+    <nav id="sidebar">
+      <img
+        src="icons/Menu.svg"
+        alt="Close Menu"
+        class="menu-btn"
+        onclick="toggleMenu()"
+      />
+
+      <div class="menu-links">
+        <a href="index.html" class="menu-item active">
+          <img src="icons/Home.svg" alt="" width="28" />
+          <span>Home</span>
+        </a>
+
+        <a href="members.html" class="menu-item">
+          <img src="icons/Management.svg" alt="" width="28" />
+          <span>Members</span>
+        </a>
+
+        <a href="registration.html" class="menu-item">
+          <img src="icons/Registration.svg" alt="" width="28" />
+          <span>Registration</span>
+        </a>
+
+        <a href="events.html" class="menu-item">
+          <img src="icons/Events.svg" alt="" width="28" />
+          <span>Events</span>
+        </a>
+
+        <a href="news.html" class="menu-item"><span>▤</span><span>News</span></a>
+        <a href="about.html" class="menu-item"><span>ⓘ</span><span>About Us</span></a>
+        <a href="join.html" class="menu-item"><span>＋</span><span>Join the Club</span></a>
+        <a href="resources.html" class="menu-item">
+          <span>⌘</span>
+          <span>Learning Resources</span>
+        </a>
+      </div>
+    </nav>
+
+    <div id="intro" class="text">
+      <div>
+        <h1>Welcome to BATU IT Club,</h1>
+        <p>
+          We are a student-led community passionate about sharing knowledge,<br />
+          building real-world projects, and hosting impactful events. <br />
+          Whether you want to learn, network, or showcase your skills, <br />
+          you’ll find your place here.
+        </p>
+      </div>
+
+      <img id="batu" src="college.png" alt="" width="521px" />
+    </div>
+
+    <div id="cards">
+      <div class="card" id="news">
+        <div class="card-header">
+          <img src="icons/News.svg" alt="News Icon" width="42" height="67" />
+          <h2>News</h2>
+        </div>
+
+        <hr />
+
+        <div class="info">
+          <div class="title-date">
+            <h3>Annual Tech Hackathon Announced</h3>
+            <p>Nov 2026</p>
+          </div>
+
+          <p>
+            Get ready to team up and build creative tech solutions over an
+            intensive 48-hour challenge with mentorship and prizes...
+          </p>
+        </div>
+
+        <hr />
+
+        <div class="info">
+          <div class="title-date">
+            <h3>Season Registrations Are Open</h3>
+            <p>Oct 2026</p>
+          </div>
+          <p>
+            Step up and become part of our active family; applications are now
+            live across all technical, PR, and media committees...
+          </p>
+        </div>
+      </div>
+
+      <div class="card" id="members">
+        <div class="card-header">
+          <img
+            src="icons/Management.svg"
+            alt="members Icon"
+            width="42"
+            height="67"
+          />
+          <h2>Members</h2>
+          <button type="button" onclick="window.location.href = 'join.html'">
+            Become a member
+          </button>
+        </div>
+
+        <hr />
+
+        <div class="info">
+          <div class="img-role">
+            <img src="icons/Profile.svg" alt="" width="43" height="36" />
+            <div class="name-role">
+              <h3>DR. osama el nahas</h3>
+              <p>Supervisor</p>
+            </div>
+          </div>
+        </div>
+
+        <hr />
+
+        <div class="info">
+          <div class="img-role">
+            <img src="icons/Profile.svg" alt="" width="43" height="36" />
+            <div class="name-role">
+              <h3>DR. Ashraf Abdelaziz</h3>
+              <p>Supervisor</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

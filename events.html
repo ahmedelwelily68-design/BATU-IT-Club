@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BATU IT Club - Events</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/events.css" />
+  <style>.event-title-link{color:inherit;text-decoration:none}.event-title-link:hover{color:#55c79a}</style>
+</head>
+<body>
+
+<!-- القائمة الجانبية المشتركة بين صفحات الموقع -->
+<button class="menu-btn menu-toggle" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+<div id="overlay" onclick="toggleMenu()"></div>
+<nav id="sidebar">
+  <button class="menu-btn menu-toggle" aria-label="Close menu" onclick="toggleMenu()">×</button>
+  <div class="menu-links">
+    <a href="index.html" class="menu-item"><span>⌂</span><span>Home</span></a>
+    <a href="events.html" class="menu-item"><span>▦</span><span>Events</span></a>
+    <a href="resources.html" class="menu-item"><span>⌘</span><span>Learning Resources</span></a>
+    <a href="members.html" class="menu-item"><span>♙</span><span>Members</span></a>
+    <a href="news.html" class="menu-item"><span>▤</span><span>News</span></a>
+    <a href="about.html" class="menu-item"><span>ⓘ</span><span>About Us</span></a>
+    <a href="registration.html" class="menu-item"><span>✎</span><span>Registration</span></a>
+    <a href="join.html" class="menu-item"><span>＋</span><span>Join the Club</span></a>
+  </div>
+</nav>
+
+<!-- بداية محتوى صفحة الفعاليات -->
+<main class="page-container">
+
+  <div class="page-topline">BATU IT Club - Events</div>
+  <header class="page-heading">
+    <div class="heading-icon">▦</div>
+    <div>
+      <h1>Upcoming Events</h1>
+      <p class="page-subtitle">Learn, connect, and build something amazing with our community.</p>
+    </div>
+  </header>
+
+
+
+  <!-- كروت الفعاليات، وكل كارت يحمل نوعه داخل data-category -->
+  <section class="event-grid" id="eventGrid">
+    <article class="event-card" data-category="hackathon">
+      <div class="event-image hackathon-image"><span>⌨</span><b>BUILD · CREATE · COMPETE</b></div>
+      <div class="event-content">
+        <h2><a class="event-title-link" href="event-details.html?event=Annual%20Tech%20Hackathon">Annual Tech Hackathon</a></h2>
+        <div class="event-meta"><span>▦ Nov 20–22, 2026</span><span>⌖ Main Campus Hall</span></div>
+        <p>An intensive 48-hour challenge to build innovative tech solutions with mentorship and prizes.</p>
+        <a class="primary-btn" href="registration.html?event=Annual%20Tech%20Hackathon">Register</a>
+      </div>
+    </article>
+
+    <article class="event-card" data-category="workshop">
+      <div class="event-image web-image"><span>&lt;/&gt;</span><b>HTML · CSS · JAVASCRIPT</b></div>
+      <div class="event-content">
+        <h2><a class="event-title-link" href="event-details.html?event=Web%20Dev%20Workshop">Web Dev Workshop</a></h2>
+        <div class="event-meta"><span>▦ Dec 05, 2026</span><span>⌖ IT Lab 3, Block B</span></div>
+        <p>Hands-on training in building responsive websites using HTML, CSS, and JavaScript basics.</p>
+        <a class="primary-btn" href="registration.html?event=Web%20Dev%20Workshop">Register</a>
+      </div>
+    </article>
+
+    <article class="event-card" data-category="seminar">
+      <div class="event-image cyber-image"><span>♙</span><b>CYBER SECURITY</b></div>
+      <div class="event-content">
+        <h2><a class="event-title-link" href="event-details.html?event=Cybersecurity%20CTF">Cybersecurity CTF</a></h2>
+        <div class="event-meta"><span>▦ Dec 18, 2026</span><span>⌖ Online / Discord</span></div>
+        <p>Put your ethical hacking and problem-solving skills to the test in a fast-paced Capture the Flag event.</p>
+        <a class="primary-btn" href="registration.html?event=Cybersecurity%20CTF">Register</a>
+      </div>
+    </article>
+  </section>
+  <p class="empty-message" id="emptyEvents" hidden>No events found in this category.</p>
+</main>
+<script src="js/script.js"></script>
+<script src="js/events.js"></script>
+</body>
+</html>
