@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BATU IT Club - Learning Resources</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/resources.css" />
+</head>
+<body>
+
+<!-- القائمة الجانبية المشتركة بين صفحات الموقع -->
+<button class="menu-btn menu-toggle" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+<div id="overlay" onclick="toggleMenu()"></div>
+<nav id="sidebar">
+  <button class="menu-btn menu-toggle" aria-label="Close menu" onclick="toggleMenu()">×</button>
+  <div class="menu-links">
+    <a href="index.html" class="menu-item"><span>⌂</span><span>Home</span></a>
+    <a href="events.html" class="menu-item"><span>▦</span><span>Events</span></a>
+    <a href="resources.html" class="menu-item"><span>⌘</span><span>Learning Resources</span></a>
+    <a href="members.html" class="menu-item"><span>♙</span><span>Members</span></a>
+    <a href="news.html" class="menu-item"><span>▤</span><span>News</span></a>
+    <a href="about.html" class="menu-item"><span>ⓘ</span><span>About Us</span></a>
+    <a href="registration.html" class="menu-item"><span>✎</span><span>Registration</span></a>
+    <a href="join.html" class="menu-item"><span>＋</span><span>Join the Club</span></a>
+  </div>
+</nav>
+
+<!-- بداية محتوى صفحة المسارات التعليمية -->
+<main class="page-container">
+
+  <header class="resources-header">
+    <div>
+      <div class="page-topline">BATU IT Club</div>
+      <h1>Learning Resources</h1>
+      <p class="page-subtitle">Choose a learning path and start developing your skills.</p>
+    </div>
+    <!-- مربع البحث الذي يستخدمه JavaScript لفلترة المسارات -->
+    <label class="search-box">
+      <span>⌕</span>
+      <input type="search" id="trackSearch" placeholder="Search tracks or courses..." />
+    </label>
+  </header>
+
+  <!-- بطاقات المجالات التعليمية -->
+  <section class="resource-grid" id="resourceGrid">
+    <article class="resource-card" data-search="web development html css javascript frontend">
+      <div class="resource-title"><span class="resource-icon">&lt;/&gt;</span><h2>Web Development</h2></div>
+      <p>Master HTML, CSS, JavaScript, and modern web frameworks to build responsive websites.</p>
+      <a href="track-details.html?track=web-development" class="explore-btn">Explore</a>
+    </article>
+
+    <article class="resource-card" data-search="cyber security penetration testing ethical hacking network defense">
+      <div class="resource-title"><span class="resource-icon">♙</span><h2>Cyber Security</h2></div>
+      <p>Explore penetration testing, ethical hacking, and network defense methodologies.</p>
+      <a href="track-details.html?track=cyber-security" class="explore-btn">Explore</a>
+    </article>
+
+    <article class="resource-card" data-search="data analysis python sql power bi data modeling">
+      <div class="resource-title"><span class="resource-icon">▥</span><h2>Data Analysis</h2></div>
+      <p>Learn Python, SQL, Power BI, and data modeling to turn raw data into insights.</p>
+      <a href="track-details.html?track=data-analysis" class="explore-btn">Explore</a>
+    </article>
+
+    <article class="resource-card" data-search="embedded systems arduino esp32 hardware programming iot automation">
+      <div class="resource-title"><span class="resource-icon">▦</span><h2>Embedded Systems</h2></div>
+      <p>Dive into Arduino, ESP32, and hardware programming for IoT and automation.</p>
+      <a href="track-details.html?track=embedded-systems" class="explore-btn">Explore</a>
+    </article>
+
+    <article class="resource-card" data-search="ui ux design user research wireframing interface">
+      <div class="resource-title"><span class="resource-icon">✧</span><h2>UI/UX Design</h2></div>
+      <p>Understand user research, wireframing, and creating beautiful interface designs.</p>
+      <a href="track-details.html?track=ui-ux-design" class="explore-btn">Explore</a>
+    </article>
+
+    <article class="resource-card" data-search="mobile apps flutter android cross platform">
+      <div class="resource-title"><span class="resource-icon">▯</span><h2>Mobile Apps</h2></div>
+      <p>Build cross-platform and native apps using Flutter, Android, and modern frameworks.</p>
+      <a href="track-details.html?track=mobile-apps" class="explore-btn">Explore</a>
+    </article>
+  </section>
+  <p class="empty-message" id="emptyTracks" hidden>No learning tracks match your search.</p>
+</main>
+<script src="js/script.js"></script>
+<script src="js/resources.js"></script>
+</body>
+</html>
